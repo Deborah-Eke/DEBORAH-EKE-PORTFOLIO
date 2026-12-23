@@ -651,71 +651,101 @@ footer{text-align:center; padding:40px 20px; border-top:1px solid #222; color:#6
 
 <!-- EXCEL MODAL -->
 <div id="excelModal" class="modal">
-  <div class="modal-content" style="max-width:800px; padding:50px">
-    <span class="close" onclick="closeModal('excelModal')">&times;</span>
-    
-    <!-- Title -->
-    <h1 style="font-size:2.8rem; font-weight:800; line-height:1.2; margin-bottom:12px">Sales Performance Dashboard Analysis using Excel</h1>
-    <p style="color:#aaa; font-size:1.1rem; margin-bottom:8px">A comprehensive Excel-based visualization analyzing sales, profit, and key metrics for a multi-region retail company</p>
-    <p style="color:#4ade80; font-size:0.95rem; margin-bottom:40px">View the file: <a href="#" style="color:#4ade80; text-decoration:underline">Download Excel</a></p>
-    
-    <!-- Single Dashboard Image -->
-    <img src="excel1.png.PNG" alt="Sales Performance Analysis" style="width:100%; border-radius:4px; margin:30px 0 10px 0">
-    <p style="color:#888; font-size:0.85rem; text-align:center; margin-bottom:40px"><i>Excel dashboard showing revenue, profit, and performance metrics across products, regions, and sales reps</i></p>
-    
-    <!-- Key Metrics Summary -->
-    <h2 style="font-size:1.8rem; font-weight:700; margin-top:50px; margin-bottom:20px">Key Metrics Summary</h2>
-    <ul style="color:#ddd; line-height:2; font-size:1.05rem; margin-bottom:40px; padding-left:25px">
-      <li><b>Total Revenue:</b> ₦2,328,370,000</li>
-      <li><b>Total Profit:</b> ₦465,674,000</li>
-      <li><b>Total Cost of Goods Sold:</b> ₦1,862,696,000</li>
-      <li><b>Total Customers:</b> 2,098</li>
-      <li><b>Overall Profit Margin:</b> 20%</li>
-    </ul>
-    
-    <!-- Data Cleaning -->
-    <h2 style="font-size:1.8rem; font-weight:700; margin-top:50px; margin-bottom:20px">Data Cleaning and Preparation</h2>
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:25px">Before any analysis, the raw sales data was cleaned and prepared in Microsoft Excel using Power Query. The following steps were applied:</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>1. Removed duplicate records.</b> The dataset was checked for repeated rows so that no sale would be counted twice and totals would not be inflated.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>2. Fixed data types.</b> Dates, revenue, COGS, and profit columns were set to their correct formats so calculations and charts would behave properly.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>3. Standardized text values.</b> Extra spaces were trimmed and capitalization of product names, cities, and regions was unified so the same value would not appear as two separate categories.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>4. Created calculated fields.</b> Profit, COGS, and profit margin measures were built to measure profitability consistently across every product, sales rep, city, and region.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:40px"><b>5. Built PivotTables and PivotCharts.</b> The clean data was summarized and interactive slicers were connected for region and product category to enable dynamic filtering.</p>
-    
-    <!-- Sales & Profit Analysis -->
-    <h2 style="font-size:1.8rem; font-weight:700; margin-top:50px; margin-bottom:20px">Sales & Profit Analysis</h2>
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px">The dashboard was built using pivot tables and charts to answer key business questions at a glance. Each visual was chosen for the type of comparison it communicates best.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>Profit by Product — bar chart.</b> A bar chart ranks products clearly to show which items drive the most profit. Laptop A13 is the most profitable product, generating ₦105,336,000 — far ahead of every other item. Sofa Classic at ₦69,248,000 and Desktop PC D21 at ₦68,640,000 follow as strong performers. Blender B10 at ₦6,870,000 and Microwave M20 at ₦13,416,000 are the lowest contributors, highlighting potential areas for pricing or promotion review.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>Sales Representative Performance — column chart.</b> A column chart compares revenue side by side across the team. Peter leads with ₦434,805,000 in revenue. Musa at ₦397,665,000 and David at ₦378,660,000 follow closely, with the team tightly grouped — a sign of a consistent, capable sales force rather than reliance on a single performer.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>Cost by City — column chart.</b> A column chart shows COGS distribution across locations. Lagos carries the highest cost of goods sold at ₦493,812,000, followed by Port Harcourt at ₦486,788,000 and Abuja at ₦458,784,000. COGS is spread fairly evenly across the cities, indicating broad operations rather than dependence on one market.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:40px"><b>Customer Trend — line chart.</b> A line chart displays change over time. The business serves 2,098 customers, but the monthly trend shows a sharp decline toward the end of the period, falling from around 500 customers to a small handful. This steep drop is the most urgent signal in the data and warrants immediate investigation.</p>
-    
-    <!-- Insights -->
-    <h2 style="font-size:1.8rem; font-weight:700; margin-top:50px; margin-bottom:20px">Key Insights and Recommendations</h2>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>1. Product performance varies significantly.</b> Focus stock and marketing on the clear profit leaders — Laptop A13, Sofa Classic, and Desktop PC D21. Review the pricing or sourcing of low-profit products such as Blender B10 and Microwave M20, or replace them with higher-margin alternatives.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>2. Margin improvement opportunity exists.</b> With COGS consuming roughly 80% of revenue, even a small reduction in the cost of goods would meaningfully raise profit. Negotiate better supplier terms, particularly in high-COGS cities like Lagos and Port Harcourt.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:18px"><b>3. Sales team performance is consistent.</b> The sales team performs consistently. Study what Peter and Musa do well and share those practices across the team to lift overall revenue.</p>
-    
-    <p style="color:#ddd; line-height:1.9; font-size:1.05rem; margin-bottom:40px"><b>4. Customer retention is urgent.</b> The sharp drop in monthly customers is the single biggest concern. Investigate the cause behind the decline and put retention measures — follow-ups, loyalty offers, and re-engagement campaigns — in place to reverse it.</p>
-    
-    <!-- Links -->
-    <div style="border-top:1px solid #333; padding-top:30px; margin-top:50px">
-      <p style="color:#ccc; font-size:1rem"><b>View repository:</b> <a href="#" style="color:#4ade80; text-decoration:underline">GitHub</a></p>
-      <p style="color:#ccc; font-size:1rem"><b>Connect:</b> <a href="https://linkedin.com/in/deborah-eke-5aaa24285/" target="_blank" style="color:#4ade80; text-decoration:underline">LinkedIn</a></p>
-    </div>
-  </div>
+<div class="modal-content" style="max-width:1000px;padding:50px;max-height:90vh;overflow-y:auto;background:#0a0a0a;color:#e5e5e5;text-align:left;line-height:1.9">
+<span class="close" onclick="closeModal('excelModal')" style="font-size:2.2rem;cursor:pointer;float:right;position:sticky;top:10px;z-index:10;background:#0a0a0a;padding:5px 10px">&times;</span>
+
+<h1 style="font-size:2.8rem;font-weight:800;margin-bottom:20px">📊 Sales Performance Dashboard — Microsoft Excel</h1>
+
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px;justify-content:center">
+<span style="background:#217346;color:#fff;padding:4px 10px;border-radius:16px;font-size:0.75rem;font-weight:600">Microsoft Excel</span>
+<span style="background:#22c55e;color:#000;padding:4px 10px;border-radius:16px;font-size:0.75rem;font-weight:600">Status: Completed</span>
+<span style="background:#3b82f6;color:#fff;padding:4px 10px;border-radius:16px;font-size:0.75rem;font-weight:600">Records: 2,098</span>
+<span style="background:#a855f7;color:#fff;padding:4px 10px;border-radius:16px;font-size:0.75rem;font-weight:600">Period: Jan-May 2025</span>
+</div>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📌 Project Overview</h2>
+<p>This project delivers an end-to-end Sales Performance Dashboard built entirely in Microsoft Excel, from raw transactional data through formula-based cleaning, PivotTable analysis, and a fully interactive dashboard with region and category slicers.</p>
+<p>The dataset covers 2,098 sales transactions across a Nigerian multi-region retail business operating in 4 cities, 4 regions, and 3 product categories between January and May 2025.</p>
+
+<h3 style="color:#4ade80;margin-top:20px">The Business Problem</h3>
+<p>A retail business selling across Lagos, Kano, Port Harcourt, and Abuja needed a single view of sales performance: which products are most profitable, which sales representatives generate the most revenue, which cities carry the highest cost burden, and how customer volume is trending month by month.</p>
+
+<h3 style="color:#4ade80;margin-top:20px">Why This Analysis Matters</h3>
+<p>With ₦2.33B in total revenue and a 20% profit margin, the business is profitable, but the monthly customer trend reveals a critical signal that revenue figures alone cannot show.</p>
+
+<img src="excel1.png.PNG" alt="Sales Performance Dashboard" style="width:100%;border-radius:8px;margin:25px 0;border:1px solid #333">
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🗂 Workbook Structure</h2>
+<ul style="line-height:2;color:#ccc">
+<li><b>Sales Data:</b> Original raw dataset, 2,098 rows, 11 columns</li>
+<li><b>Instructions:</b> Project brief</li>
+<li><b>CLEANED DATA:</b> Prepared dataset with 5 calculated columns</li>
+<li><b>PIVOT TABLE:</b> All PivotTables and PivotCharts</li>
+<li><b>DASHBOARD:</b> Final interactive dashboard with slicers and KPI cards</li>
+</ul>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🎯 Project Objectives</h2>
+<ul style="line-height:2;color:#ccc">
+<li>Calculate Revenue, COGS, Profit, and Customer count</li>
+<li>Rank all 10 products by total profit</li>
+<li>Compare all 6 sales representatives by revenue</li>
+<li>Show COGS distribution across the 4 cities</li>
+<li>Track monthly customer volume</li>
+<li>Enable filtering by Region and Product Category</li>
+</ul>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🧹 Data Preparation Process</h2>
+<p><b>Month:</b> Extracted from Date for monthly grouping.</p>
+<p><b>Revenue</b> = Unit Price × Quantity</p>
+<p><b>COGS</b> = Cost Price × Quantity</p>
+<p><b>Profit</b> = Revenue − COGS</p>
+<p>All 2,098 calculated values were verified, zero mismatches. The raw data had zero missing values and zero duplicates.</p>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📊 PivotTable Analysis</h2>
+<p><b>Products by Profit:</b> Laptop A13 at ₦105,336,000 generates over 15 times the profit of Blender B10 at ₦6,870,000.</p>
+<p><b>Sales Rep by Revenue:</b> Peter leads at ₦434,805,000, Grace is lowest at ₦367,835,000.</p>
+<p><b>City by COGS:</b> Lagos carries the largest share at ₦493,812,000.</p>
+<p><b>Monthly Customers:</b> April 536, March 525, January 520, February 499, May just 18.</p>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📈 Key Metrics Summary</h2>
+<table style="width:100%;border-collapse:collapse;margin:20px 0">
+<tr><td style="padding:10px;border-bottom:1px solid #333">Total Revenue</td><td style="padding:10px;border-bottom:1px solid #333"><b>₦2,328,370,000</b></td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #333">Total COGS</td><td style="padding:10px;border-bottom:1px solid #333"><b>₦1,862,696,000</b></td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #333">Total Profit</td><td style="padding:10px;border-bottom:1px solid #333"><b>₦465,674,000</b></td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #333">Profit Margin</td><td style="padding:10px;border-bottom:1px solid #333"><b>20%</b></td></tr>
+<tr><td style="padding:10px">Total Customers</td><td style="padding:10px"><b>2,098</b></td></tr>
+</table>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">💡 Key Insights</h2>
+<ol style="line-height:2;color:#ccc">
+<li><b>Laptop A13 is the clear profit leader</b> at ₦105,336,000, 52% more than Sofa Classic.</li>
+<li><b>Bottom three products contribute less than 9% of profit:</b> Blender B10, Microwave M20, and Office Chair Pro.</li>
+<li><b>Sales team is consistent,</b> within a tight ₦67M revenue band.</li>
+<li><b>Lagos carries the highest COGS</b> at ₦493.8M.</li>
+<li><b>COGS consumes 80% of revenue,</b> leaving a thin 20% margin.</li>
+<li><b>May customer drop to 18 is the most urgent signal,</b> from 536 in April.</li>
+</ol>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📢 Business Recommendations</h2>
+<ol style="line-height:2;color:#ccc">
+<li>Investigate the May customer drop immediately.</li>
+<li>Prioritise Laptop A13 in inventory and marketing.</li>
+<li>Review pricing or sourcing of the bottom three products.</li>
+<li>Target Lagos for cost reduction negotiations.</li>
+<li>Study what Peter does differently and share it with the team.</li>
+</ol>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🧠 Skills Demonstrated</h2>
+<p>Excel Formulas, PivotTables, PivotCharts, Slicers, KPI Cards, Dashboard Design, and Data Storytelling.</p>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">✅ Conclusion</h2>
+<p>This project shows that rigorous, actionable analysis does not require specialised software. Every KPI was calculated with formulas, every insight surfaced through PivotTables, and every finding made navigable through dashboard slicers.</p>
+
+<div style="border-top:1px solid #333;padding-top:30px;margin-top:40px;text-align:center">
+<a href="https://github.com/Deborah-Eke/Sales-Analysis" target="_blank" style="padding:14px 28px;background:#4ade80;color:#0a0a0a;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block">View Full Code on GitHub →</a>
+</div>
+
+</div>
 </div>
 </div>
 

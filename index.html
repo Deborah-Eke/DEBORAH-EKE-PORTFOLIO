@@ -662,15 +662,15 @@ footer{text-align:center; padding:40px 20px; border-top:1px solid #222; color:#6
 </div>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📋 Table of Contents</h2>
-<ul style="line-height:2;color:#aaa"><li>Project Overview</li><li>Dashboard Preview</li><li>Workbook Structure</li><li>Dataset Information</li><li>Project Objectives</li><li>Tools & Techniques</li><li>Data Preparation Process</li><li>PivotTable Analysis</li><li>Dashboard Visuals</li><li>Key Metrics Summary</li><li>Key Insights</li><li>Business Recommendations</li><li>Project Workflow</li><li>Skills Demonstrated</li><li>Results Summary</li><li>Conclusion</li></ul>
+<ul style="line-height:2;color:#aaa"><li>Project Overview</li><li>Dashboard Preview</li><li>Workbook Structure</li><li>Dataset Information</li><li>Project Objectives</li><li>Tools & Techniques</li><li>Data Preparation Process</li><li>PivotTable Analysis</li><li>Dashboard Visuals</li><li>Key Metrics Summary</li><li>Key Insights</li><li>Business Recommendations</li><li>Project Workflow</li><li>Folder Structure</li><li>Skills Demonstrated</li><li>Results Summary</li><li>Conclusion</li></ul>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📌 Project Overview</h2>
-<p>This project delivers an end-to-end Sales Performance Dashboard built entirely in Microsoft Excel, from raw transactional data through formula-based cleaning, PivotTable analysis, and a fully interactive dashboard with region and category slicers.</p>
+<p>This project delivers an end-to-end <b>Sales Performance Dashboard</b> built entirely in Microsoft Excel — from raw transactional data through formula-based cleaning, PivotTable analysis, and a fully interactive dashboard with region and category slicers.</p>
 <p>The dataset covers 2,098 sales transactions across a Nigerian multi-region retail business operating in 4 cities, 4 regions, and 3 product categories between January and May 2025.</p>
 <h3 style="color:#4ade80;margin-top:20px">The Business Problem</h3>
-<p>A retail business selling across Lagos, Kano, Port Harcourt, and Abuja needed a single view of sales performance: which products are most profitable, which sales representatives generate the most revenue, which cities carry the highest cost burden, and how customer volume is trending month by month. The raw data contained only transaction inputs with no calculated measures.</p>
+<p>A retail business selling across Lagos, Kano, Port Harcourt, and Abuja needed a single view of sales performance — which products are most profitable, which sales representatives generate the most revenue, which cities carry the highest cost burden, and how customer volume is trending month by month. The raw data contained only the transaction inputs (unit price, quantity, cost price) with no calculated measures, making it impossible to answer these questions without additional preparation.</p>
 <h3 style="color:#4ade80;margin-top:20px">Why This Analysis Matters</h3>
-<p>With ₦2.33B in total revenue and a 20% profit margin, the business is profitable, but the monthly customer trend reveals a critical signal that revenue figures alone cannot show.</p>
+<p>With ₦2.33B in total revenue and a 20% profit margin, the business is profitable — but the monthly customer trend reveals a critical signal that revenue figures alone cannot show. Understanding where profit is made and where it is at risk requires connecting product, geography, sales rep, and time dimensions in a single analytical view, which the dashboard provides.</p>
 <h3 style="color:#4ade80;margin-top:20px">Objective</h3>
 <p>To transform 2,098 raw sales records into a clean, formula-driven analytical dataset, build PivotTables covering profitability, city-level COGS, sales rep performance, and customer trend, and deliver an interactive Excel dashboard with slicers for Region and Product Category.</p>
 
@@ -678,66 +678,94 @@ footer{text-align:center; padding:40px 20px; border-top:1px solid #222; color:#6
 <img src="excel1.png.PNG" alt="Sales Performance Dashboard" style="width:100%;border-radius:8px;margin:15px 0;border:1px solid #333">
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🗂 Workbook Structure</h2>
+<p>The Excel workbook contains five sheets, each serving a specific purpose in the analytics workflow:</p>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
-<tr><td style="padding:10px;border:1px solid #333"><b>Sales Data</b></td><td style="padding:10px;border:1px solid #333">Original raw dataset, 2,098 rows, 11 columns, untouched</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Instructions</b></td><td style="padding:10px;border:1px solid #333">Project brief describing cleaning and KPI tasks</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>CLEANED DATA</b></td><td style="padding:10px;border:1px solid #333">Prepared dataset with 5 calculated columns</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>PIVOT TABLE</b></td><td style="padding:10px;border:1px solid #333">All PivotTables and PivotCharts</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Sales Data</b></td><td style="padding:10px;border:1px solid #333">Original raw dataset — 2,098 rows, 11 columns, untouched</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Instructions</b></td><td style="padding:10px;border:1px solid #333">Project brief describing the cleaning and KPI tasks</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>CLEANED DATA</b></td><td style="padding:10px;border:1px solid #333">Prepared dataset with 5 calculated columns added using Excel formulas</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>PIVOT TABLE</b></td><td style="padding:10px;border:1px solid #333">All PivotTables and PivotCharts used for analysis</td></tr>
 <tr><td style="padding:10px;border:1px solid #333"><b>DASHBOARD</b></td><td style="padding:10px;border:1px solid #333">Final interactive dashboard with slicers, KPI cards, and charts</td></tr>
 </table>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🗃 Dataset Information</h2>
+<h3>Raw Data (Sales Data sheet)</h3>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
 <tr><td style="padding:10px;border:1px solid #333"><b>Rows</b></td><td style="padding:10px;border:1px solid #333">2,098 transactions</td></tr>
 <tr><td style="padding:10px;border:1px solid #333"><b>Columns</b></td><td style="padding:10px;border:1px solid #333">11</td></tr>
 <tr><td style="padding:10px;border:1px solid #333"><b>Period</b></td><td style="padding:10px;border:1px solid #333">January 2025 – May 2025</td></tr>
 <tr><td style="padding:10px;border:1px solid #333"><b>Missing Values</b></td><td style="padding:10px;border:1px solid #333">0</td></tr>
 <tr><td style="padding:10px;border:1px solid #333"><b>Duplicate Rows</b></td><td style="padding:10px;border:1px solid #333">0</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Cities</b></td><td style="padding:10px;border:1px solid #333">Abuja, Kano, Lagos, Port Harcourt</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Categories</b></td><td style="padding:10px;border:1px solid #333">Electronics, Furniture, Home Appliances</td></tr>
 </table>
+<h3>Raw Columns</h3>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
-<tr><td style="padding:10px;border:1px solid #333"><b>Month</b></td><td style="padding:10px;border:1px solid #333">Extracted from Date</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Revenue</b></td><td style="padding:10px;border:1px solid #333">Unit Price × Quantity</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>COGS</b></td><td style="padding:10px;border:1px solid #333">Cost Price × Quantity</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Profit</b></td><td style="padding:10px;border:1px solid #333">Revenue − COGS</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Customer</b></td><td style="padding:10px;border:1px solid #333">Count of transactions</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Date</td><td style="padding:10px;border:1px solid #333">Date</td><td style="padding:10px;border:1px solid #333">Transaction date</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Region</td><td style="padding:10px;border:1px solid #333">Text</td><td style="padding:10px;border:1px solid #333">East / North / South / West</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">City</td><td style="padding:10px;border:1px solid #333">Text</td><td style="padding:10px;border:1px solid #333">Abuja / Kano / Lagos / Port Harcourt</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Customer Type</td><td style="padding:10px;border:1px solid #333">Text</td><td style="padding:10px;border:1px solid #333">Corporate / Retail</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Channel</td><td style="padding:10px;border:1px solid #333">Text</td><td style="padding:10px;border:1px solid #333">Online / Store</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Product</td><td style="padding:10px;border:1px solid #333">Text</td><td style="padding:10px;border:1px solid #333">10 product names</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Category</td><td style="padding:10px;border:1px solid #333">Text</td><td style="padding:10px;border:1px solid #333">Electronics / Furniture / Home Appliances</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Unit Price</td><td style="padding:10px;border:1px solid #333">Number</td><td style="padding:10px;border:1px solid #333">Selling price per unit (₦)</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Quantity</td><td style="padding:10px;border:1px solid #333">Number</td><td style="padding:10px;border:1px solid #333">Units sold</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Sales Rep</td><td style="padding:10px;border:1px solid #333">Text</td><td style="padding:10px;border:1px solid #333">6 sales representatives</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Cost Price</td><td style="padding:10px;border:1px solid #333">Number</td><td style="padding:10px;border:1px solid #333">Cost per unit (₦)</td></tr>
+</table>
+<h3>Columns Added During Preparation</h3>
+<table style="width:100%;border-collapse:collapse;margin:20px 0">
+<tr><td style="padding:10px;border:1px solid #333"><b>Month</b></td><td style="padding:10px;border:1px solid #333">Extracted from Date</td><td style="padding:10px;border:1px solid #333">Enables monthly grouping in PivotTables</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Revenue</b></td><td style="padding:10px;border:1px solid #333">Unit Price × Quantity</td><td style="padding:10px;border:1px solid #333">Total selling value per transaction</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>COGS</b></td><td style="padding:10px;border:1px solid #333">Cost Price × Quantity</td><td style="padding:10px;border:1px solid #333">Total cost of goods sold per transaction</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Profit</b></td><td style="padding:10px;border:1px solid #333">Revenue − COGS</td><td style="padding:10px;border:1px solid #333">Gross profit per transaction</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Customer</b></td><td style="padding:10px;border:1px solid #333">Count of transactions</td><td style="padding:10px;border:1px solid #333">Customer volume metric</td></tr>
 </table>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🎯 Project Objectives</h2>
-<ul style="line-height:2;color:#ccc"><li>Calculate Revenue, COGS, Profit, and Customer count</li><li>Rank all 10 products by total profit</li><li>Compare all 6 sales representatives by revenue</li><li>Show COGS distribution across the 4 cities</li><li>Track monthly customer volume</li><li>Enable filtering by Region and Product Category</li><li>Deliver a single-page dashboard for management reporting</li></ul>
+<ul style="line-height:2;color:#ccc"><li>Calculate the four core KPIs: Revenue, COGS, Profit, and Customer count</li><li>Rank all 10 products by total profit to identify top and bottom performers</li><li>Compare all 6 sales representatives by total revenue generated</li><li>Show how cost of goods sold is distributed across the 4 cities</li><li>Track monthly customer volume to identify trends and seasonal patterns</li><li>Enable interactive filtering by Region and Product Category</li><li>Deliver a single-page dashboard suitable for management reporting</li></ul>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🛠 Tools & Techniques</h2>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
-<tr><td style="padding:10px;border:1px solid #333"><b>Microsoft Excel</b></td><td style="padding:10px;border:1px solid #333">Complete project</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Excel Formulas</b></td><td style="padding:10px;border:1px solid #333">Calculated columns</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>PivotTables</b></td><td style="padding:10px;border:1px solid #333">Aggregation by product, rep, city, month</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>PivotCharts</b></td><td style="padding:10px;border:1px solid #333">Bar, column, pie, and line charts</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Slicers</b></td><td style="padding:10px;border:1px solid #333">Region and Category filters</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>KPI Cards</b></td><td style="padding:10px;border:1px solid #333">Profit, Revenue, COGS, Customer</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Microsoft Excel</b></td><td style="padding:10px;border:1px solid #333">Complete project — cleaning, analysis, and dashboard</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Excel Formulas</b></td><td style="padding:10px;border:1px solid #333">Calculated columns (Revenue, COGS, Profit, Month)</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>PivotTables</b></td><td style="padding:10px;border:1px solid #333">Aggregation by product, sales rep, city, and month</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>PivotCharts</b></td><td style="padding:10px;border:1px solid #333">Bar chart, column chart, pie chart, and line chart</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Slicers</b></td><td style="padding:10px;border:1px solid #333">Interactive Region and Category filters</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>KPI Cards</b></td><td style="padding:10px;border:1px solid #333">Headline metrics (Total Profit, Revenue, COGS, Customer)</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Dashboard Design</b></td><td style="padding:10px;border:1px solid #333">Formatted layout with blue corporate theme</td></tr>
 </table>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🧹 Data Preparation Process</h2>
-<p>All preparation was performed using Excel formulas in the CLEANED DATA sheet, keeping original data untouched.</p>
-<p><b>Step 1 Month:</b> Extracted abbreviated month name from Date.</p>
-<p><b>Step 2 Revenue = Unit Price × Quantity.</b> Verified across 2,098 rows, zero mismatches.</p>
-<p><b>Step 3 COGS = Cost Price × Quantity.</b> Verified, zero mismatches.</p>
-<p><b>Step 4 Profit = Revenue − COGS.</b> Verified, zero mismatches.</p>
-<p><b>Step 5 Customer:</b> Added for customer count KPI, 2,098 total.</p>
+<p>The raw Sales Data sheet contained only the base transaction columns — no calculated measures existed. All preparation was performed using Excel formulas in the CLEANED DATA sheet, keeping the original data untouched as a reference layer.</p>
+<h3>Cleaned Data Sheet</h3>
+<img src="cleaned_data.png" alt="Cleaned Data" style="width:100%;border-radius:8px;margin:15px 0;border:1px solid #333">
+<p><b>Step 1 — Added the Month column:</b> A Month column was extracted from the Date column using an Excel formula to return the abbreviated month name (Jan, Feb, Mar, Apr, May). This column was needed so PivotTables could group customer counts and revenue by month in the correct chronological order.</p>
+<p><b>Step 2 — Calculated Revenue:</b> Revenue = Unit Price × Quantity. Applied across all 2,098 rows. All values verified, zero mismatches.</p>
+<p><b>Step 3 — Calculated COGS:</b> COGS = Cost Price × Quantity. Applied across all 2,098 rows. All values verified, zero mismatches.</p>
+<p><b>Step 4 — Calculated Profit:</b> Profit = Revenue − COGS. Applied across all 2,098 rows. All values verified, zero mismatches.</p>
+<p><b>Step 5 — Added Customer column:</b> Added to support customer count KPI (2,098 total customers).</p>
+<p><b>Data Quality Confirmation:</b> Zero missing values and zero duplicate rows across all 11 columns.</p>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📊 PivotTable Analysis</h2>
-<p><b>1. Products by Profit:</b> Laptop A13 ₦105,336,000, over 15 times Blender B10 ₦6,870,000.</p>
-<p><b>2. Sales Rep by Revenue:</b> Peter ₦434,805,000 leads, Grace ₦367,835,000 lowest, narrow ₦67M spread.</p>
-<p><b>3. City by COGS:</b> Lagos ₦493,812,000 largest share. Total matches ₦1,862,696,000 exactly.</p>
-<p><b>4. Monthly Customers:</b> April 536, March 525, January 520, February 499, May just 18.</p>
+<p>Four PivotTables were built in the PIVOT TABLE sheet, each answering a specific business question.</p>
+<h3>PivotTable screenshot</h3>
+<img src="pivot_table.png" alt="Pivot Table" style="width:100%;border-radius:8px;margin:15px 0;border:1px solid #333">
+<p><b>PivotTable 1 — Products by Profit:</b> Which products generate the most and least profit? Laptop A13 at ₦105,336,000 generates over 15 times the profit of Blender B10 at ₦6,870,000.</p>
+<p><b>PivotTable 2 — Sales Rep by Revenue:</b> Peter leading at ₦434,805,000 and Grace at the bottom at ₦367,835,000 — a relatively narrow ₦67M spread indicating a consistent, well-balanced team.</p>
+<p><b>PivotTable 3 — City by COGS:</b> Lagos carrying the largest share at ₦493,812,000. The four-city total matches overall COGS KPI of ₦1,862,696,000 exactly.</p>
+<p><b>PivotTable 4 — Monthly Customer Count:</b> Dramatic drop in May to just 18 transactions — the most important finding in the entire dataset.</p>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📈 Dashboard Visuals</h2>
-<p><b>KPI Cards:</b> Total Profit ₦465,674,000, Revenue ₦2,328,370,000, COGS ₦1,862,696,000, Customers 2,098.</p>
-<p><b>Products by Profit, horizontal bar chart:</b> Ranks Laptop A13 down to Blender B10, connected to Category slicer.</p>
-<p><b>City by COGS, pie chart:</b> Shows proportional share, Lagos largest slice.</p>
-<p><b>Sales Rep by Revenue, column chart:</b> Peter tallest, uniform heights show team consistency.</p>
-<p><b>Monthly Customer, line chart:</b> Makes May drop from 499 to 18 immediately visible.</p>
-<p><b>Slicers:</b> Region and Category filter all charts and KPI cards together.</p>
+<p>The DASHBOARD sheet presents all findings in a single interactive page with four charts and four KPI headline cards, controlled by Region and Category slicers.</p>
+<table style="width:100%;border-collapse:collapse;margin:20px 0">
+<tr><td style="padding:10px;border:1px solid #333">Total Profit</td><td style="padding:10px;border:1px solid #333">₦465,674,000</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total Revenue</td><td style="padding:10px;border:1px solid #333">₦2,328,370,000</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total COGS</td><td style="padding:10px;border:1px solid #333">₦1,862,696,000</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total Customers</td><td style="padding:10px;border:1px solid #333">2,098</td></tr>
+</table>
+<p><b>Products by Profit — Horizontal Bar Chart:</b> Ranks all 10 products from Laptop A13 (₦105,336,000) down to Blender B10 (₦6,870,000). Connected to Category slicer.</p>
+<p><b>City by COGS — 3D Pie Chart:</b> Shows proportional share of ₦1.86B COGS. Lagos at ₦493,812,000 holds largest slice.</p>
+<p><b>Sales Rep by Revenue — Column Chart:</b> Peter's ₦434,805,000 bar is tallest, uniform heights tell story of team-wide consistency.</p>
+<p><b>Monthly Customer — Line Chart:</b> Makes dramatic May drop, from 499 in February to just 18 in May, immediately visible.</p>
+<p><b>Slicers:</b> Region (East, North, South, West) and Category (Electronics, Furniture, Home Appliances) filter entire dashboard simultaneously.</p>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📈 Key Metrics Summary</h2>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
@@ -745,11 +773,12 @@ footer{text-align:center; padding:40px 20px; border-top:1px solid #222; color:#6
 <tr><td style="padding:10px;border:1px solid #333">Total COGS</td><td style="padding:10px;border:1px solid #333"><b>₦1,862,696,000</b></td></tr>
 <tr><td style="padding:10px;border:1px solid #333">Total Profit</td><td style="padding:10px;border:1px solid #333"><b>₦465,674,000</b></td></tr>
 <tr><td style="padding:10px;border:1px solid #333">Profit Margin</td><td style="padding:10px;border:1px solid #333"><b>20%</b></td></tr>
-<tr><td style="padding:10px;border:1px solid #333">Top Product</td><td style="padding:10px;border:1px solid #333"><b>Laptop A13 — ₦105,336,000</b></td></tr>
-<tr><td style="padding:10px;border:1px solid #333">Second Product</td><td style="padding:10px;border:1px solid #333"><b>Sofa Classic — ₦69,248,000</b></td></tr>
-<tr><td style="padding:10px;border:1px solid #333">Lowest Product</td><td style="padding:10px;border:1px solid #333"><b>Blender B10 — ₦6,870,000</b></td></tr>
-<tr><td style="padding:10px;border:1px solid #333">Top Sales Rep</td><td style="padding:10px;border:1px solid #333"><b>Peter — ₦434,805,000</b></td></tr>
-<tr><td style="padding:10px;border:1px solid #333">Lowest Sales Rep</td><td style="padding:10px;border:1px solid #333"><b>Grace — ₦367,835,000</b></td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total Customers</td><td style="padding:10px;border:1px solid #333"><b>2,098</b></td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Top Product by Profit</td><td style="padding:10px;border:1px solid #333"><b>Laptop A13 — ₦105,336,000</b></td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Second Product by Profit</td><td style="padding:10px;border:1px solid #333"><b>Sofa Classic — ₦69,248,000</b></td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Lowest Product by Profit</td><td style="padding:10px;border:1px solid #333"><b>Blender B10 — ₦6,870,000</b></td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Top Sales Rep by Revenue</td><td style="padding:10px;border:1px solid #333"><b>Peter — ₦434,805,000</b></td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Lowest Sales Rep by Revenue</td><td style="padding:10px;border:1px solid #333"><b>Grace — ₦367,835,000</b></td></tr>
 <tr><td style="padding:10px;border:1px solid #333">Highest COGS City</td><td style="padding:10px;border:1px solid #333"><b>Lagos — ₦493,812,000</b></td></tr>
 <tr><td style="padding:10px;border:1px solid #333">Lowest COGS City</td><td style="padding:10px;border:1px solid #333"><b>Abuja — ₦423,312,000</b></td></tr>
 <tr><td style="padding:10px;border:1px solid #333">Busiest Month</td><td style="padding:10px;border:1px solid #333"><b>April — 536 customers</b></td></tr>
@@ -757,56 +786,93 @@ footer{text-align:center; padding:40px 20px; border-top:1px solid #222; color:#6
 </table>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">💡 Key Insights</h2>
-<ol style="line-height:2;color:#ccc">
-<li><b>Laptop A13 is clear profit leader</b> at ₦105,336,000, 52% more than Sofa Classic.</li>
-<li><b>Bottom three products contribute less than 9% of profit:</b> Blender B10, Microwave M20, Office Chair Pro.</li>
-<li><b>Sales team within tight ₦67M band,</b> Peter ₦434.8M, Grace ₦367.8M.</li>
-<li><b>Lagos carries highest COGS</b> at ₦493.8M.</li>
-<li><b>COGS consumes 80% of revenue,</b> thin 20% margin.</li>
-<li><b>May drop to 18 is most urgent signal,</b> from 536 in April.</li>
-<li><b>Customer volume stable January to April.</b></li>
-<li><b>Categories serve different margin profiles</b> by region via slicer.</li>
-</ol>
+<p><b>1. Laptop A13 is the clear profit leader at ₦105,336,000.</b> It generates 52% more profit than second-ranked Sofa Classic at ₦69,248,000 and over 15 times Blender B10 at ₦6,870,000.</p>
+<p><b>2. Bottom three products contribute less than 9% of total profit.</b> Blender B10 (₦6.9M), Microwave M20 (₦13.4M), and Office Chair Pro (₦18.1M) together contribute ₦38.4M.</p>
+<p><b>3. Sales team performs within tight ₦67M revenue band.</b> Peter leads at ₦434.8M and Grace at ₦367.8M — 15% gap.</p>
+<p><b>4. Lagos carries highest COGS at ₦493.8M.</b></p>
+<p><b>5. COGS consumes 80% of every naira earned.</b> Gross margin is 20%.</p>
+<p><b>6. May customer drop to 18 is most urgent business signal.</b> April 536, March 525, January 520, February 499, May 18.</p>
+<p><b>7. Customer volume was stable from January to April.</b></p>
+<p><b>8. Electronics, Furniture, and Home Appliances serve different margin profiles</b> by region via Category slicer.</p>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📢 Business Recommendations</h2>
-<ol style="line-height:2;color:#ccc">
-<li>Investigate May customer drop immediately.</li>
-<li>Prioritise Laptop A13 in inventory and marketing.</li>
-<li>Review pricing or sourcing of bottom three products.</li>
-<li>Target Lagos for cost reduction negotiations.</li>
-<li>Study what Peter does differently and share with team.</li>
-</ol>
+<p><b>1. Investigate May customer drop immediately.</b></p>
+<p><b>2. Prioritise Laptop A13 in inventory and marketing planning.</b></p>
+<p><b>3. Review pricing or sourcing of bottom three products.</b></p>
+<p><b>4. Target Lagos for cost reduction negotiations.</b></p>
+<p><b>5. Study what Peter does differently and share it with the team.</b></p>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🔄 Project Workflow</h2>
-<pre style="background:#1a1a1a;padding:15px;border-radius:8px;overflow-x:auto;font-size:0.85rem">Raw Sales Data (2,098 rows)
- ▼
-Data Preparation (Month, Revenue, COGS, Profit, Customer)
- ▼
-PivotTable Analysis (Product, Rep, City, Month)
- ▼
-Dashboard (KPI Cards, Charts, Slicers)
- ▼
-Insights & Recommendations</pre>
+<pre style="background:#1a1a1a;padding:15px;border-radius:8px;overflow-x:auto;font-size:0.85rem">Raw Sales Data (Sales Data sheet — 2,098 rows, 11 columns)
+            │
+            ▼
+  Data Preparation (CLEANED DATA sheet)
+  ├── Added Month column (extracted from Date)
+  ├── Calculated Revenue = Unit Price × Quantity
+  ├── Calculated COGS = Cost Price × Quantity
+  ├── Calculated Profit = Revenue − COGS
+  └── Added Customer column for headcount KPI
+            │
+            ▼
+  PivotTable Analysis (PIVOT TABLE sheet)
+  ├── Products by Profit (ranked descending)
+  ├── Sales Rep by Revenue (ranked descending)
+  ├── City by COGS (ranked descending)
+  └── Monthly Customer Count (Jan – May)
+            │
+            ▼
+  Dashboard (DASHBOARD sheet)
+  ├── 4 KPI headline cards
+  ├── Horizontal bar chart — Products by Profit
+  ├── Pie chart — City by COGS
+  ├── Column chart — Sales Rep by Revenue
+  ├── Line chart — Monthly Customer trend
+  └── Region and Category slicers
+            │
+            ▼
+  Key Insights & Business Recommendations</pre>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📁 Folder Structure</h2>
+<pre style="background:#1a1a1a;padding:15px;border-radius:8px;overflow-x:auto;font-size:0.85rem">Sales-Performance-Excel-Dashboard/
+│
+├── 📂 Workbook/
+│   └── Eke_Deborah_EXCEL_Project.xlsx
+│
+├── 📂 Images/
+│   ├── excel_dashboard.png
+│   ├── pivot_table.png
+│   ├── cleaned_data.png
+│   ├── sum_of_revenue.png
+│   └── cost_of_good_sold.png
+│
+└── README.md</pre>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">🧠 Skills Demonstrated</h2>
 <table style="width:100%;border-collapse:collapse;margin:20px 0">
-<tr><td style="padding:10px;border:1px solid #333"><b>Excel Formulas</b></td><td style="padding:10px;border:1px solid #333">Calculated across 2,098 rows</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>PivotTables</b></td><td style="padding:10px;border:1px solid #333">Four dimensions</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>PivotCharts</b></td><td style="padding:10px;border:1px solid #333">Bar, column, pie, line</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Slicers</b></td><td style="padding:10px;border:1px solid #333">Region and Category</td></tr>
-<tr><td style="padding:10px;border:1px solid #333"><b>Dashboard Design</b></td><td style="padding:10px;border:1px solid #333">KPI cards, blue theme</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Excel Formulas</b></td><td style="padding:10px;border:1px solid #333">Revenue, COGS, Profit, Month — calculated across 2,098 rows</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Formula Accuracy</b></td><td style="padding:10px;border:1px solid #333">All three calculated columns verified — zero mismatches</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>PivotTables</b></td><td style="padding:10px;border:1px solid #333">Four PivotTables covering product, rep, city, and time dimensions</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>PivotCharts</b></td><td style="padding:10px;border:1px solid #333">Bar, column, pie, and line charts built from PivotTable data</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Slicers</b></td><td style="padding:10px;border:1px solid #333">Region and Category slicers connected to all dashboard visuals</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Dashboard Design</b></td><td style="padding:10px;border:1px solid #333">Single-page layout with KPI cards and consistent blue theme</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Data Storytelling</b></td><td style="padding:10px;border:1px solid #333">Monthly customer trend and product profit ranking framed as business questions</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Business Analysis</b></td><td style="padding:10px;border:1px solid #333">Recommendations tied to specific findings from the data</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Workbook Organisation</b></td><td style="padding:10px;border:1px solid #333">Five-sheet structure separating raw data, preparation, analysis, and output</td></tr>
 </table>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">📝 Results Summary</h2>
-<p>This project transforms 2,098 raw retail transactions into an interactive Excel dashboard giving management complete view of product profitability, sales team performance, city-level cost, and customer trend. The May count of 18 against prior average over 500 was only visible because monthly trend was visualised as line chart.</p>
+<p>This project transforms 2,098 raw retail sales transactions into an interactive Excel dashboard that gives management a complete view of product profitability, sales team performance, city-level cost distribution, and customer volume trend. Using Excel formulas to calculate Revenue, COGS, Profit, and Month — then building four PivotTables and a fully slicer-connected dashboard — the project demonstrates end-to-end Excel analytical capability without any external tools. The most important finding — a May customer count of 18 against a prior-month average of over 500 — was only visible because the monthly trend was visualised as a line chart rather than a summary total, showing the power of choosing the right visual for each business question.</p>
 
 <h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">✅ Conclusion</h2>
-<p>Rigorous analysis does not require specialised software. Every KPI calculated with formulas, every insight surfaced through PivotTables, every finding navigable through slicers.</p>
-<p><b>Eke Deborah</b> — Data Analyst | Excel · Power BI · SQL · Python</p>
+<p>This Excel project shows that rigorous, actionable analysis does not require specialised software. Starting from a clean transactional dataset, every KPI was calculated with formulas, every insight was surfaced through PivotTables, and every finding was made navigable through dashboard slicers. The result is a tool that a sales manager can use on any device with Excel installed — filtering by region and category, reading the key metrics at a glance, and acting on the findings the same day.</p>
+
+<h2 style="font-size:1.8rem;margin-top:40px;margin-bottom:15px">👤 Author</h2>
+<p><b>Eke Deborah (Debbie Oly)</b> — Data Analyst | Excel · Power BI · SQL · Python</p>
+<p>🔗 <a href="https://linkedin.com/in/deborah-eke-5aaa24285/" target="_blank" style="color:#4ade80">LinkedIn</a> | 📧 ekedeboraholuchi@gmail.com | 🐙 <a href="https://github.com/Deborah-Eke/Sales-Analysis" target="_blank" style="color:#4ade80">GitHub</a></p>
+<p style="color:#666;font-size:0.9rem"><i>Dataset covers simulated Nigerian retail sales transactions from January to May 2025.</i></p>
 
 <div style="border-top:1px solid #333;padding-top:30px;margin-top:40px;text-align:center">
-<a href="https://github.com/Deborah-Eke/Sales-Analysis" target="_blank" style="padding:14px 28px;background:#4ade80;color:#0a0a0a;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block">View Full Code on GitHub →</a>
-</div>
+<a href="https://github.com/Deborah-Eke/Sales-Analysis" target="_blank" style="padding:14px 28px;background:#4ade80;color:#0a0a0a;border-radius:8px;text-decoration:none;font-weight:700;font-size:1.05rem;display:inline-block">View Full Code on GitHub →</a>
 </div>
 </div>
 </div>

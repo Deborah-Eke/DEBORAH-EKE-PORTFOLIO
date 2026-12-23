@@ -885,6 +885,206 @@ footer{text-align:center; padding:40px 20px; border-top:1px solid #222; color:#6
 </div>
 </div>
 
+ <!-- RESTAURANT MODAL -->
+<div id="restaurantModal" class="modal">
+<div class="modal-content" style="max-width:1000px;padding:50px;max-height:90vh;overflow-y:auto;background:#0a0a0a;color:#e5e5e5;text-align:left;line-height:1.9">
+<span class="close" onclick="closeModal('restaurantModal')" style="font-size:2.2rem;cursor:pointer;float:right;position:sticky;top:10px;z-index:10;background:#0a0a0a;padding:5px 10px">&times;</span>
+<h1 style="font-size:1.9rem;font-weight:800;line-height:1.3">🍽️ Turning Data Into Delicious Decisions</h1>
+<h3>Restaurant Performance Analysis-6-Month Review (Jan–Jun 2026)</h3>
+<p><span style="background:#CC2927;color:#fff;padding:4px 10px;border-radius:16px">SQL Server T-SQL</span> <span style="background:#217346;color:#fff;padding:4px 10px;border-radius:16px">Microsoft Excel</span> <span style="background:#F2C811;color:#000;padding:4px 10px;border-radius:16px">Power BI Desktop</span></p>
+<p><span style="background:#22c55e;color:#000;padding:4px 10px;border-radius:16px">Status Completed</span> <span style="background:#3b82f6;color:#fff;padding:4px 10px;border-radius:16px">Dataset 1,800 Transactions</span> <span style="background:#f97316;color:#fff;padding:4px 10px;border-radius:16px">Period Jan–Jun 2026</span> <span style="background:#a855f7;color:#fff;padding:4px 10px;border-radius:16px">Dashboards 4</span></p>
+
+<h2 style="margin-top:40px">📑 Table of Contents</h2>
+<ul><li>About This Project</li><li>The Client Problem</li><li>Dataset Overview</li><li>Data Dictionary</li><li>Project Workflow</li><li>Tools Used</li><li>Data Cleaning Process</li><li>Exploratory Data Analysis</li><li>Dashboards Overview</li><li>Key Insights</li><li>Business Recommendations</li><li>Expected Impact</li><li>Implementation Plan</li><li>Project Structure</li><li>About Me</li></ul>
+
+<h2 style="margin-top:40px">📌 About This Project</h2>
+<p>This project is a full-cycle restaurant performance analysis covering <b>1,800 transactions</b> across a 6-month period (January to June 2026). Working as a Data Analyst Intern with Team Oreo, I used <b>SQL Server</b>, <b>Microsoft Excel</b>, and <b>Power BI</b> to clean, explore, and visualise the data, ultimately producing 4 interactive dashboards and a set of data-driven recommendations to improve profitability, reduce waste, and improve customer satisfaction.</p>
+<blockquote><b>My role:</b> End-to-end data analyst — from raw data ingestion and cleaning in SQL Server, through pivot-table EDA in Excel, to a fully published 4-page Power BI report with DAX-calculated KPIs.</blockquote>
+<p><b>Project Title:</b> <i>Turning Data Into Delicious Decisions</i><br><b>Organisation:</b> Team Oreo</p>
+
+<h2 style="margin-top:40px">🔴 The Client Problem</h2>
+<p>The restaurant approached us with <b>three core pain points</b>:</p>
+<table style="width:100%;border-collapse:collapse"><tr><td style="padding:10px;border:1px solid #333">1</td><td style="padding:10px;border:1px solid #333"><b>Waste is costly</b></td><td style="padding:10px;border:1px solid #333">Food waste directly erodes gross profit margin</td></tr><tr><td style="padding:10px;border:1px solid #333">2</td><td style="padding:10px;border:1px solid #333"><b>Customer complaints are rising</b></td><td style="padding:10px;border:1px solid #333">Complaint rate exceeded the 2% internal target</td></tr><tr><td style="padding:10px;border:1px solid #333">3</td><td style="padding:10px;border:1px solid #333"><b>Delivery prep is too slow</b></td><td style="padding:10px;border:1px solid #333">Long preparation times are damaging delivery experience</td></tr></table>
+<p>These problems were backed by data — but the restaurant had no single view of performance. My task was to build that visibility.</p>
+
+<h2 style="margin-top:40px">📊 Dataset Overview</h2>
+<table style="width:100%;border-collapse:collapse">
+<tr><td style="padding:10px;border:1px solid #333"><b>Source</b></td><td style="padding:10px;border:1px solid #333">Legacy Group internal POS system</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Period</b></td><td style="padding:10px;border:1px solid #333">1 January 2026 – 30 June 2026</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Rows (raw)</b></td><td style="padding:10px;border:1px solid #333">1,810 transactions</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Rows (after cleaning)</b></td><td style="padding:10px;border:1px solid #333">1,800 transactions (10 duplicates removed)</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Columns</b></td><td style="padding:10px;border:1px solid #333">24</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Unique Customers</b></td><td style="padding:10px;border:1px solid #333">440</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Menu Items</b></td><td style="padding:10px;border:1px solid #333">16</td></tr>
+<tr><td style="padding:10px;border:1px solid #333"><b>Order Channels</b></td><td style="padding:10px;border:1px solid #333">Dine-in, Delivery, Takeaway</td></tr></table>
+<p><b>Key financial figures confirmed in the cleaned dataset:</b></p>
+<table style="width:100%;border-collapse:collapse">
+<tr><td style="padding:10px;border:1px solid #333">Total Net Revenue</td><td style="padding:10px;border:1px solid #333">£19,988.63</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total Gross Profit</td><td style="padding:10px;border:1px solid #333">£13,521.88</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total Food Cost</td><td style="padding:10px;border:1px solid #333">£6,466.75</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total Waste Cost</td><td style="padding:10px;border:1px solid #333">£462.65</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Total Discount Given</td><td style="padding:10px;border:1px solid #333">£745.62</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Average Order Value</td><td style="padding:10px;border:1px solid #333">£11.10</td></tr>
+<tr><td style="padding:10px;border:1px solid #333">Gross Profit Margin</td><td style="padding:10px;border:1px solid #333">67.6%</td></tr></table>
+
+<h2 style="margin-top:40px">📖 Data Dictionary</h2>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:0.9rem">
+<tr><th style="padding:8px;border:1px solid #333">Column Name</th><th style="padding:8px;border:1px solid #333">Data Type</th><th style="padding:8px;border:1px solid #333">Description</th><th style="padding:8px;border:1px solid #333">Example Value</th></tr>
+<tr><td style="padding:8px;border:1px solid #333">Transaction_ID</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Unique identifier for each individual transaction record</td><td style="padding:8px;border:1px solid #333">TX-500001</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Order_ID</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Unique identifier for each customer order (one order may contain multiple items)</td><td style="padding:8px;border:1px solid #333">ORD-10001</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Order_Date</td><td style="padding:8px;border:1px solid #333">DATE</td><td style="padding:8px;border:1px solid #333">The calendar date the order was placed</td><td style="padding:8px;border:1px solid #333">2026-01-15</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Order_Time</td><td style="padding:8px;border:1px solid #333">TIME</td><td style="padding:8px;border:1px solid #333">The time of day the order was placed</td><td style="padding:8px;border:1px solid #333">14:17:00</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Day_of_Week</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Day name corresponding to the order date</td><td style="padding:8px;border:1px solid #333">Saturday</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Customer_ID</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Unique identifier for each customer</td><td style="padding:8px;border:1px solid #333">CUST-1288</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Customer_Segment</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Customer loyalty classification: New, Returning, or Loyal</td><td style="padding:8px;border:1px solid #333">Returning</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Order_Channel</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">How the order was placed — Dine-in, Delivery, or Takeaway</td><td style="padding:8px;border:1px solid #333">Dine-in</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Menu_Item</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Name of the food or drink item ordered</td><td style="padding:8px;border:1px solid #333">Margherita Pizza</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Category</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Product category grouping — Main, Starter, Side, Dessert, Drink</td><td style="padding:8px;border:1px solid #333">Main</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Quantity</td><td style="padding:8px;border:1px solid #333">INT</td><td style="padding:8px;border:1px solid #333">Number of units of the menu item ordered</td><td style="padding:8px;border:1px solid #333">1</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Unit_Price_GBP</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Listed selling price per single unit, in GBP</td><td style="padding:8px;border:1px solid #333">£10.50</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Gross_Sales_GBP</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Total revenue before discount: Quantity × Unit_Price_GBP</td><td style="padding:8px;border:1px solid #333">£10.50</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Discount_Percent</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Percentage discount applied to this transaction, if any</td><td style="padding:8px;border:1px solid #333">5.00</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Discount_Value_GBP</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Pound value of the discount deducted</td><td style="padding:8px;border:1px solid #333">£0.53</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Net_Sales_GBP</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Actual revenue collected after discount: Gross_Sales − Discount_Value</td><td style="padding:8px;border:1px solid #333">£9.97</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Food_Cost_GBP</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Cost of ingredients to produce this item</td><td style="padding:8px;border:1px solid #333">£3.20</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Gross_Profit_GBP</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Profit on this item: Net_Sales − Food_Cost</td><td style="padding:8px;border:1px solid #333">£6.77</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Waste_Quantity</td><td style="padding:8px;border:1px solid #333">INT</td><td style="padding:8px;border:1px solid #333">Number of units wasted in this transaction (0 = no waste)</td><td style="padding:8px;border:1px solid #333">1</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Waste_Cost_GBP</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Monetary value of wasted items: Waste_Quantity × Food_Cost_per_unit</td><td style="padding:8px;border:1px solid #333">£3.20</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Waste_Reason</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Reason waste occurred: Expired Stock, Overproduction, Preparation Error, Damaged, or NULL</td><td style="padding:8px;border:1px solid #333">Expired Stock</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Preparation_Time_Min</td><td style="padding:8px;border:1px solid #333">INT</td><td style="padding:8px;border:1px solid #333">Minutes taken to prepare and fulfil the order</td><td style="padding:8px;border:1px solid #333">9</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Customer_Rating</td><td style="padding:8px;border:1px solid #333">DECIMAL</td><td style="padding:8px;border:1px solid #333">Customer satisfaction score for this order, on a scale of 1.0 to 5.0</td><td style="padding:8px;border:1px solid #333">4.3</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Complaint_Received</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Whether the order generated a customer complaint: Yes or No</td><td style="padding:8px;border:1px solid #333">No</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Payment_Method</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">How the customer paid — Card, Cash, Apple Pay, Google Pay</td><td style="padding:8px;border:1px solid #333">Card</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Staff_ID</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Identifier for the member of staff who handled the order</td><td style="padding:8px;border:1px solid #333">EMP-106</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Price_Tier</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Product price tier classification — Premium, Mid-range, or Budget</td><td style="padding:8px;border:1px solid #333">Mid-range</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Trading_Window</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Time-of-day operating period — Morning, Afternoon, or Evening</td><td style="padding:8px;border:1px solid #333">Afternoon</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Week_Label</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">ISO-style week identifier for weekly trend analysis</td><td style="padding:8px;border:1px solid #333">W01</td></tr>
+<tr><td style="padding:8px;border:1px solid #333">Month</td><td style="padding:8px;border:1px solid #333">VARCHAR</td><td style="padding:8px;border:1px solid #333">Calendar month of the order, used for monthly trend aggregation</td><td style="padding:8px;border:1px solid #333">January 2026</td></tr>
+</table></div>
+
+<h2 style="margin-top:40px">🔄 Project Workflow</h2>
+<p>My analysis followed the same structure as the client-facing presentation: from problem identification through to final recommendations.</p>
+<pre style="background:#1a1a1a;padding:15px;overflow-x:auto">RAW DATA (1,810 rows × 24 cols) → DATA CLEANING (SQL Server / Excel / PowerBI) → DATA VALIDATION (1,800 clean rows confirmed) → EXPLORATORY DATA ANALYSIS → Dashboard1 Executive Overview / Dashboard2 Operations Deep Dive / Dashboard3 Customer &amp; Quality / Dashboard4 Control Dashboard → INSIGHTS (13 key findings) → RECOMMENDATIONS (5 actionable strategies)</pre>
+
+<h2 style="margin-top:40px">🛠️ Tools Used</h2>
+<p><b>Microsoft SQL Server (T-SQL):</b> Used for all primary data cleaning and initial exploration. I created a dedicated database (TeamOreo_Restaurant), imported the raw dataset, and performed all deduplication, NULL handling, and standardisation in T-SQL before exporting the clean file.</p>
+<p><b>Microsoft Excel:</b> Used for exploratory data analysis after cleaning. I built pivot tables to analyse product performance, revenue by trading window, discount patterns, and waste-to-food-cost ratios. Excel also served as the source workbook for KPI summary tables shared with the team.</p>
+<p><b>Power BI Desktop:</b> Used to build the final 5-page interactive report (4 analytical dashboards + 1 data notes page). I wrote all DAX measures from scratch, configured slicers, KPI cards, gauges, conditional colouring, and dual-axis trend lines.</p>
+
+<h2 style="margin-top:40px">🧹 Data Cleaning Process</h2>
+<p>All cleaning was performed in <b>SQL Server (T-SQL)</b> using my Week 1 assignment script.</p>
+<p><b>Step 1 — Database and table creation:</b> Created a dedicated database TeamOreo_Restaurant and defined the Restaurant_Raw_Data schema with correct data types for all 24 columns.</p>
+<p><b>Step 2 — Data import verification:</b> Confirmed successful import: SELECT COUNT(*) AS Total_Rows returned 1,810 rows. Ran SELECT TOP 10 * to visually inspect column values before any modifications.</p>
+<p><b>Step 3 — Missing value audit:</b> Used SUM(CASE WHEN column IS NULL THEN 1 ELSE 0 END) across all key columns. Customer_Segment imputed as 'Unknown', Payment_Method imputed as 'Unknown', Waste_Reason imputed as 'Unspecified' where Waste_Quantity &gt; 0.</p>
+<p><b>Step 4 — Duplicate detection and removal:</b></p>
+<pre style="background:#1a1a1a;padding:15px;overflow-x:auto">SELECT Transaction_ID, COUNT(*) AS Number_of_Records
+FROM team_oreo_restaurant_internship_dataset
+GROUP BY Transaction_ID
+HAVING COUNT(*) &gt; 1;
+
+WITH CleanedData AS (
+  SELECT *, ROW_NUMBER() OVER (PARTITION BY Transaction_ID ORDER BY Transaction_ID) AS RowNumber
+  FROM team_oreo_restaurant_internship_dataset
+)
+SELECT * INTO team_oreo_restaurant_internship_dataset_Cleaneds
+FROM CleanedData WHERE RowNumber = 1;</pre>
+<p><b>Result:</b> 10 duplicate rows removed — 1,810 raw rows reduced to 1,800 clean rows.</p>
+<p><b>Step 5 — Product name standardisation:</b> Applied LTRIM/RTRIM to Menu_Item. Fixed typo Margherita Pzza to Margherita Pizza.</p>
+<p><b>Step 6 — Net Sales recalculation:</b> Net_Sales_GBP = ROUND((Quantity * Unit_Price_GBP) - Discount_Value_GBP, 2).</p>
+<p><b>Step 7 — Validation queries:</b> Total revenue (£19,988.63), total orders, average order value (£11.10), best-selling products, waste percentage, and complaint rate confirmed.</p>
+
+<h2 style="margin-top:40px">🔍 Exploratory Data Analysis</h2>
+<p><b>Revenue Analysis:</b> Monthly revenue grew from £3,204.66 (Jan) to £3,611.71 (Jun) — a +12.7% increase. Afternoon (886 orders) and Evening (875 orders) dominate; Morning accounts for only 39 orders (2.2%). Top revenue product: Chicken Burger £3,015.29 | Bottom: Garlic Bread £407.80.</p>
+<p><b>Order Channel Analysis:</b> Dine-in: 1,001 orders (55.6%) | Delivery: 460 | Takeaway: 339. 34.3% of all orders received a discount (618 of 1,800).</p>
+<p><b>Waste Analysis:</b> Total waste: £462.65 against food cost of £6,466.75 = 7.15% waste rate. Side Salad (22%), Garlic Bread (14%), Veggie Burger (12%).</p>
+<p><b>Complaint Analysis:</b> Overall complaint rate: 2.78% (50 complaints from 1,800 orders). Dine-in 3.20% | Delivery 2.39% | Takeaway 2.06%. 64% of all complaints originated from Dine-in.</p>
+<p><b>Customer Analysis:</b> Loyalty member share: 19.89% (target: 25%). AOV full-price £11.40 | discounted £10.10. Average rating: 4.38★ (target: 4.5★).</p>
+
+<h2 style="margin-top:40px">📊 Dashboards Overview</h2>
+<p>My Power BI report contains <b>4 analytical dashboards</b> and 1 supporting data notes page.</p>
+<h3>Dashboard 1 — Executive Overview</h3><p><i>High-level financial and operational summary for senior management</i></p>
+<img src="Dashboard1.PNG" style="width:100%;border-radius:8px;margin:15px 0">
+<p><b>KPIs displayed:</b> £19.99K Total Revenue · 1,800 Total Orders · 12.52 min Avg Processing Time · 4.38 Avg Customer Rating (shown in red — below 4.5★ target)</p>
+<p><b>Visuals:</b> Date range slicer and Order Channel dropdown · Donut chart avg monthly revenue by channel — Dine-in 55.53% (£1.85K), Takeaway 25.47% (£0.85K), Delivery 19% (£0.63K) · Column bar chart ranking all 16 menu items — Chicken Burger leads at ~£3.0K, Garlic Bread lowest at ~£0.4K · Dual-axis line chart revenue trend and waste rate · Horizontal bar revenue by trading window — Afternoon £10.2K, Evening £9.4K, Morning £0.4K</p>
+<p><b>What this page tells the business:</b> Revenue is growing (+12.7%), dine-in dominates, and customer rating below target signals a service quality gap.</p>
+
+<h3>Dashboard 2 — Operations Deep Dive</h3><p><i>Food waste by product and trading window, and preparation time by item</i></p>
+<img src="Dashboard2.PNG" style="width:100%;border-radius:8px;margin:15px 0">
+<p><b>KPIs displayed:</b> 157 Waste Quantity · 7.15% Waste Rate % · 12.52 min Avg Processing Time · £462.65 Waste Cost</p>
+<p><b>Visuals:</b> Waste % per product red above 10%: Side Salad (~22%), Garlic Bread (~14%), Veggie Burger (~12%), Chocolate Cake (~10%) · Waste cost by trading window — Evening £253.15, Afternoon £196.30, Morning £13.20 · Avg processing time — Fish &amp; Chips (~21 min) and Chicken Pasta (~20 min) slowest · Waste rate by price tier — Premium ~8%, Budget ~7%, Mid-range ~6%</p>
+<p><b>What this page tells the business:</b> Overall 7.15% waste rate looks healthy, but four items above 10% threshold. Evening generates most waste cost. Fish &amp; Chips and Chicken Pasta are bottleneck items.</p>
+
+<h3>Dashboard 3 — Customer &amp; Quality</h3><p><i>Satisfaction scores, complaint distribution, loyalty programme health, and discount impact</i></p>
+<img src="Dashboard3.jpeg" style="width:100%;border-radius:8px;margin:15px 0">
+<p><b>KPIs displayed:</b> 4.38 Avg Rating · 2.78% Complaint Rate · 50 Total Complaints · 440 Unique Customers · 19.89% Loyalty Share %</p>
+<p><b>Visuals:</b> Slicers Loyalty Group, Order Channel, Trading Window · AOV full-price (~£11.40) vs discounted (~£10.10) · Complaints by channel — Dine-in 32 (64%), Delivery 11 (22%), Takeaway 7 (14%) · Weekly avg wait time vs 15-minute target W01 to W27 · Rating by trading window — Morning (4.41), Evening (4.40), Afternoon (4.36)</p>
+<p><b>What this page tells the business:</b> 64% complaints from Dine-in points to service quality problem. Loyalty 19.89% below target, discounting costs ~£1.30 per order.</p>
+
+<h3>Dashboard 4 — Control Dashboard</h3><p><i>Real-time KPI health gauges, weekly trend lines, and trading window status at a glance</i></p>
+<img src="Dashboard4.jpeg" style="width:100%;border-radius:8px;margin:15px 0">
+<p><b>KPIs displayed (gauges):</b> Waste % 7.15% ✅ (target 10%) · Complaint Rate 2.78% 🔴 (target 2%) · Avg Wait Time 12.52 min ✅ (target 15) · Avg Processing Time 12.52 min ✅ (target 15)</p>
+<table style="width:100%;border-collapse:collapse;font-size:0.9rem"><tr><td style="padding:8px;border:1px solid #333">Afternoon</td><td style="padding:8px;border:1px solid #333">5.93% ✅</td><td style="padding:8px;border:1px solid #333">3.39% ❌</td><td style="padding:8px;border:1px solid #333">4.36 ⚠️</td><td style="padding:8px;border:1px solid #333">12.72 ✅</td><td style="padding:8px;border:1px solid #333">886</td><td style="padding:8px;border:1px solid #333">£10,208.34</td></tr><tr><td style="padding:8px;border:1px solid #333">Evening</td><td style="padding:8px;border:1px solid #333">8.30% ✅</td><td style="padding:8px;border:1px solid #333">2.17% ❌</td><td style="padding:8px;border:1px solid #333">4.40 ⚠️</td><td style="padding:8px;border:1px solid #333">12.48 ✅</td><td style="padding:8px;border:1px solid #333">875</td><td style="padding:8px;border:1px solid #333">£9,425.78</td></tr><tr><td style="padding:8px;border:1px solid #333">Morning</td><td style="padding:8px;border:1px solid #333">12.04% ❌</td><td style="padding:8px;border:1px solid #333">2.56% ❌</td><td style="padding:8px;border:1px solid #333">4.41 ⚠️</td><td style="padding:8px;border:1px solid #333">9.05 ✅</td><td style="padding:8px;border:1px solid #333">39</td><td style="padding:8px;border:1px solid #333">£354.51</td></tr><tr><td style="padding:8px;border:1px solid #333"><b>Total</b></td><td style="padding:8px;border:1px solid #333"><b>7.15% ✅</b></td><td style="padding:8px;border:1px solid #333"><b>2.78% ❌</b></td><td style="padding:8px;border:1px solid #333"><b>4.38 ⚠️</b></td><td style="padding:8px;border:1px solid #333"><b>12.52 ✅</b></td><td style="padding:8px;border:1px solid #333"><b>1,800</b></td><td style="padding:8px;border:1px solid #333"><b>£19,988.63</b></td></tr></table>
+<p><b>What this page tells the business:</b> Red Complaint Rate gauge is unmissable. Morning waste 12.04% with just £354.51 from 39 orders. Every trading window complaints above target.</p>
+<p><b>Key DAX measures:</b></p>
+<pre style="background:#1a1a1a;padding:15px;overflow-x:auto">Total Revenue = SUM(RestaurantData[Net_Sales_GBP])
+Total_Order = DISTINCTCOUNT(RestaurantData[Order_ID])
+Waste Rate % = DIVIDE(SUM(RestaurantData[Waste_Cost_GBP]), SUM(RestaurantData[Food_Cost_GBP]))
+Complaint Rate % = DIVIDE(COUNTROWS(FILTER(RestaurantData, RestaurantData[Complaint_Received]="Yes")), [Total_Order])
+Avg Processing Time = AVERAGE(RestaurantData[Preparation_Time_Min])
+Loyalty Member Share % = DIVIDE(COUNTROWS(FILTER(RestaurantData, RestaurantData[Customer_Segment]="Loyal")), [Total_Order])
+AOV = DIVIDE([Total Revenue], [Total_Order])</pre>
+
+<h2 style="margin-top:40px">💡 Key Insights</h2>
+<p>Each insight follows the <b>Problem → Action → Observation → Business Meaning</b> structure.</p>
+<p><b>Insight 1:</b> Problem: no visibility into waste rate. Action: Waste_Cost ÷ Food_Cost. Observation: 7.15%, below 10% but 4 products exceeding. Meaning: £462.65 lost to waste.</p>
+<p><b>Insight 2:</b> Side Salad highest waste rate at 22%, nearly double Garlic Bread (14%). Portion control needed.</p>
+<p><b>Insight 3:</b> Complaint rate 2.78%, exceeding 2% target — flagged RED. 50 complaints reputational risk.</p>
+<p><b>Insight 4:</b> 64% complaints from Dine-in despite 55.6% orders. Dine-in rate 3.20% disproportionately high.</p>
+<p><b>Insight 5:</b> Delivery prep 16.0 minutes vs 10.9 takeaway — 47% gap.</p>
+<p><b>Insight 6:</b> Rating 4.38★ below target, lowest ratings cluster in Dine-in.</p>
+<p><b>Insight 7:</b> Loyalty share 19.89%, below 25% target.</p>
+<p><b>Insight 8:</b> AOV full-price £11.40 vs discounted £10.10 — £1.30 gap, 34.3% orders discounted.</p>
+<p><b>Insight 9:</b> Morning only 39 orders (2.2%).</p>
+<p><b>Insight 10:</b> Soft Drink leads units (281) but Chicken Burger leads revenue (£3,015.29).</p>
+<p><b>Insight 11:</b> Revenue grew £3,204.66 (Jan) to £3,611.71 (Jun) — +12.7%.</p>
+<p><b>Insight 12:</b> Waste reasons: Expired Stock largest contributor.</p>
+<p><b>Insight 13:</b> AOV £11.10 below £12.22 target, discounting contributing factor.</p>
+
+<h2 style="margin-top:40px">🎯 Business Recommendations</h2>
+<p><b>R1 — Reduce Food Waste:</b> Dynamic par-level ordering, batch prep timers, FIFO rotation. Expected: waste below 5%, recover £150–200.</p>
+<p><b>R2 — Fix Dine-In Complaint Rate:</b> Root-cause by staff shift, table-side check-ins, staff training. Expected: complaint below 2%, rating toward 4.5★.</p>
+<p><b>R3 — Speed Up Delivery:</b> Dedicated delivery prep station, batch-prep, 12-minute target. Expected: gap under 5 minutes.</p>
+<p><b>R4 — Revamp Loyalty:</b> Tiered non-discount rewards, enrolment campaign. Expected: loyalty to 25%, AOV toward £12.22.</p>
+<p><b>R5 — Optimise Morning:</b> Evaluate staffing cost, pilot reduced-hours/grab-and-go, breakfast promotion.</p>
+
+<h2 style="margin-top:40px">📈 Expected Impact</h2>
+<table style="width:100%;border-collapse:collapse"><tr><td style="padding:10px;border:1px solid #333">Waste Rate</td><td style="padding:10px;border:1px solid #333">7.15%</td><td style="padding:10px;border:1px solid #333">&lt; 5.00%</td><td style="padding:10px;border:1px solid #333">−2.15 pp</td></tr><tr><td style="padding:10px;border:1px solid #333">Complaint Rate</td><td style="padding:10px;border:1px solid #333">2.78%</td><td style="padding:10px;border:1px solid #333">&lt; 2.00%</td><td style="padding:10px;border:1px solid #333">−0.78 pp</td></tr><tr><td style="padding:10px;border:1px solid #333">Avg Rating</td><td style="padding:10px;border:1px solid #333">4.38★</td><td style="padding:10px;border:1px solid #333">≥ 4.50★</td><td style="padding:10px;border:1px solid #333">+0.12★</td></tr><tr><td style="padding:10px;border:1px solid #333">Delivery Prep</td><td style="padding:10px;border:1px solid #333">16.0 min</td><td style="padding:10px;border:1px solid #333">≤ 12.0 min</td><td style="padding:10px;border:1px solid #333">−4.0 min</td></tr><tr><td style="padding:10px;border:1px solid #333">Loyalty Share</td><td style="padding:10px;border:1px solid #333">19.89%</td><td style="padding:10px;border:1px solid #333">≥ 25.00%</td><td style="padding:10px;border:1px solid #333">+5.11 pp</td></tr><tr><td style="padding:10px;border:1px solid #333">AOV</td><td style="padding:10px;border:1px solid #333">£11.10</td><td style="padding:10px;border:1px solid #333">≥ £12.22</td><td style="padding:10px;border:1px solid #333">+£1.12</td></tr></table>
+
+<h2 style="margin-top:40px">📅 Implementation Plan</h2>
+<p><b>Phase 1 — Quick Wins (Weeks 1–3):</b> Deploy Control Dashboard daily, FIFO rotation, brief dine-in staff.</p>
+<p><b>Phase 2 — Build Systems (Weeks 4–6):</b> Dedicated delivery prep station, loyalty redesign, morning pilot.</p>
+<p><b>Phase 3 — Optimise &amp; Measure (Weeks 7–9):</b> Weekly KPI review, assess loyalty, mid-cycle report.</p>
+
+<h2 style="margin-top:40px">📁 Project Structure</h2>
+<pre style="background:#1a1a1a;padding:15px;overflow-x:auto">restaurant-analysis/
+├── Data/ raw_dataset.csv, cleaned_dataset.csv
+├── SQL/ TEAM_OREO_WEEK_1_ASSIGNMENT.sql
+├── Excel/ Team_2_Analysis_Workbook.xlsx
+├── PowerBI/ TeamOreo_Dashboard.pbix, TeamOreo_Week4_PowerBI_Summary.docx
+├── Presentation/ TeamOreo_FinalPresentation.pptx
+├── Images/ Dashboard1.png, Dashboard2.png, Dashboard3.png, Dashboard4.png
+└── README.md</pre>
+
+<h2 style="margin-top:40px">👩🏽‍💻 About Me</h2>
+<p><b>Eke Deborah Oluchukwu</b><br>Data Analyst Intern | Legacy Group — Team Oreo<br>Intern ID: TO/DA/IN/002</p>
+<p>I'm a data analyst with hands-on experience in the full analytics cycle — from raw data cleaning in SQL through to published interactive dashboards in Power BI.</p>
+<ul><li>T-SQL — window functions, CTEs, NULL imputation, deduplication, recalculation</li><li>Excel — pivot tables, KPI summaries, product and waste analysis</li><li>Power BI — DAX measures, slicers, gauges, conditional formatting, multi-page reporting</li><li>Data storytelling — Problem → Action → Observation → Business Meaning</li></ul>
+<p><i>"Without data, you're just another person with an opinion." — W. Edwards Deming</i></p>
+<p>GitHub: Deborah-Eke | LinkedIn: Deborah Eke | Email: ekedeboraholuchi@gmail.com</p>
+<div style="text-align:center;margin-top:40px"><a href="https://github.com/Deborah-Eke/Restaurant_Analysis" target="_blank" style="padding:14px 28px;background:#4ade80;color:#0a0a0a;border-radius:8px;text-decoration:none;font-weight:700">View Full Code on GitHub →</a></div>
+</div>
+</div>
+
 <!-- ACHIEVEMENTS SECTION -->
 <section id="achievements">
   <h2>Achievements</h2>
